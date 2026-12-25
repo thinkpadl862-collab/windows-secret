@@ -1,0 +1,6 @@
+{
+  "name": "أسرار ويندوز",
+  "description": "دليل عربي شامل لأسرار ويندوز المخفية، إصلاح المشاكل، اختصارات لوحة المفاتيح، وفحص حقيقي لحالة هاتف أندرويد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
